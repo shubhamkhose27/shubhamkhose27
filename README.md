@@ -1,5 +1,4 @@
-
-<!--# Hi there 👋, I'm Shubham Khose  
+# Hi there 👋, I'm Shubham Khose  
 
 🎓 **M.Tech Student** in Space, Planetary & Astronomical Sciences & Engineering (SPASE) at IIT Kanpur  
 🔭 Currently working on **Particle-in-Cell (PIC) Simulations of Beam–Plasma Interactions in the Solar Corona**  
@@ -30,6 +29,3 @@
 
 ⭐️ *I’m always eager to collaborate on projects related to space science and plasma physics!*  
 
-**shubhamkhose27/shubhamkhose27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
--->
